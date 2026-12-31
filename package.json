@@ -64,7 +64,7 @@
     "globals": "^17.4.0",
     "jasmine": "^6.1.0",
     "jasmine-spec-reporter": "7.0.0",
-    "semver": "7.7.4",
+    "semver": "7.8.6",
     "tree-kill": "1.2.2",
     "webpack-cli": "^6.0.1"
   },
